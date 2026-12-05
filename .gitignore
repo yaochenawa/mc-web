@@ -1,0 +1,14 @@
+# 依赖与缓存
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+# 隧道工具
+bin/cloudflared.exe
